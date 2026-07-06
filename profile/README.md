@@ -1,4 +1,5 @@
-## Hi there 👋
+<img src="./roblox-dance.gif" width="100%" alt="/e dance">
+its actually a transparent bg and not a lie. ty tenor
 
 <!--
 
